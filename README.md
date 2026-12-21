@@ -11,6 +11,8 @@ The project uses a sample student dataset to perform data cleaning, exploratory 
 - Python
 - Pandas
 - Matplotlib
+- MySQL
+- MySQL Connector/Python
 
 ## ✨ Features
 
@@ -25,6 +27,9 @@ The project uses a sample student dataset to perform data cleaning, exploratory 
 - Map department names using `map()`
 - Create summary tables using `pivot_table()`
 - Analyze correlation between study hours, attendance, and marks
+- Connect Python with MySQL database
+- Retrieve student records using SQL queries
+- Fetch and display database records using Python
 
 ## 📈 Data Visualizations
 
@@ -45,16 +50,113 @@ The project generates five visualizations:
 - Best-performing department: IT
 - Study hours and marks show a strong positive correlation in this sample dataset.
 
+
 ## 📁 Project Structure
 
 ```text
 student_performance_analysis/
 │
 ├── student_analysis.py
+├── mysql_connection.py
 ├── students.csv
 └── README.md
 ```
 
+
+## 📁 Project Structure
+
+```text
+student_performance_analysis/
+│
+├── student_analysis.py
+├── mysql_connection.py
+├── students.csv
+└── README.md
+```
+
+
+## 📁 Project Structure
+
+```text
+student_performance_analysis/
+│
+├── student_analysis.py
+├── mysql_connection.py
+├── students.csv
+└── README.md
+```
+is/ 
+
+## 📁 Project Structure
+
+```text
+student_performance_analysis/
+│
+├── student_analysis.py
+├── mysql_connection.py
+├── students.csv
+└── README.md
+```
+
+
+## 📁 Project Structure
+
+```text
+student_performance_analysis/
+│
+├── student_analysis.py
+├── mysql_connection.py
+├── students.csv
+└── README.md
+```
+
+
+## 📁 Project Structure
+
+```text
+student_performance_analysis/
+│
+├── student_analysis.py
+├── mysql_connection.py
+├── students.csv
+└── README.md
+```
+
+
+## 📁 Project Structure
+
+```text
+student_performance_analysis/
+│
+├── student_analysis.py
+├── mysql_connection.py
+├── students.csv
+└── README.md
+```
+
+
+## 📁 Project Structure
+
+```text
+student_performance_analysis/
+│
+├── student_analysis.py
+├── mysql_connection.py
+├── students.csv
+└── README.md
+```
+
+
+## 📁 Project Structure
+
+```text
+student_performance_analysis/
+│
+├── student_analysis.py
+├── mysql_connection.py
+├── students.csv
+└── README.md
+```
 ## ⚙️ Installation and Execution
 
 ### 1. Clone the repository
